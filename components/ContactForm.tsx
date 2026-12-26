@@ -63,7 +63,7 @@ export function ContactForm({ serviceRequest = false }: { serviceRequest?: boole
               <option>Sistema de gestión ISO 9001</option>
               <option>Sistema de gestión ISO 14001</option>
               <option>Sistema de gestión ISO 45001</option>
-              <option>Sistema de gestión ISO 22001</option>
+              <option>Sistema de gestión ISO 22000</option>
               <option>Sistema de gestión ISO 37001</option>
               <option>Sistema de gestión ISO 21001</option>
               <option>Unidad de inspección</option>

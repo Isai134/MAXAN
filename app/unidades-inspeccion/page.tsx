@@ -1,3 +1,5 @@
+import { Courses } from '@/components/Courses';
+import { inspectionCourses } from '@/data/service-portfolio';
 import { ClipboardCheck, FileSearch, ShieldCheck } from 'lucide-react';
 import { ButtonLink } from '@/components/ButtonLink';
 import { CTA } from '@/components/CTA';
@@ -38,6 +40,22 @@ export default function InspectionUnitsPage() {
         aside={<ButtonLink href="/solicitud-servicio">Consultar alcance</ButtonLink>}
       />
       <SectionWrapper>
+        <MotionReveal className="mb-12">
+          <div className="grid gap-6 lg:grid-cols-[1fr_2fr]">
+            <div>
+              <p className="eyebrow">Verificación</p>
+              <p className="font-mono text-xl text-maxan-700">NOM-035-STPS-2018</p>
+            </div>
+            <div>
+              <h2 className="section-title">Factores de riesgo psicosocial en el trabajo</h2>
+              <p className="body-copy mt-5">
+                La norma orienta a los centros de trabajo para identificar, analizar y prevenir
+                riesgos psicosociales y promover un entorno organizacional favorable.
+              </p>
+              <Courses items={inspectionCourses} />
+            </div>
+          </div>
+        </MotionReveal>
         <div className="border-t border-ink/15">
           {[
             [

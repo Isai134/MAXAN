@@ -1,3 +1,5 @@
+import { Courses } from '@/components/Courses';
+import { equalityCourses } from '@/data/service-portfolio';
 import { Check, Download, Mail } from 'lucide-react';
 import Image from 'next/image';
 import { ButtonLink } from '@/components/ButtonLink';
@@ -115,6 +117,26 @@ export default function Nmx025DistinctionPage() {
           </a>
         </div>
       </SectionWrapper>
+      <div className="bg-surface">
+        <SectionWrapper id="capacitacion" className="scroll-mt-24">
+          <MotionReveal className="grid gap-8 lg:grid-cols-2">
+            <div>
+              <p className="eyebrow">Capacitación · NMX-R-025-SCFI-2015</p>
+              <h2 className="section-title">Formación para tu centro de trabajo</h2>
+            </div>
+            <div>
+              <p className="leading-7 text-secondary">
+                Desde el diagnóstico inicial hasta el mantenimiento del distintivo, elige la
+                formación que necesita tu equipo.
+              </p>
+              <Courses items={equalityCourses} />
+              <ButtonLink href="/capacitaciones/calendario-capacitaciones" variant="secondary">
+                Consultar calendario
+              </ButtonLink>
+            </div>
+          </MotionReveal>
+        </SectionWrapper>
+      </div>
       <CTA title="¿Listo para obtener el Distintivo NMX-R-025?" />
     </>
   );
